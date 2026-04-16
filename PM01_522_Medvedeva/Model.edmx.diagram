@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="6c6289f75f7a43c1b7afe2a08fca8401" Name="Diagram1">
+        <EntityTypeShape EntityType="user07Model.Orders" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="user07Model.Products" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="user07Model.ProductType" Width="1.5" PointX="0.75" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="user07Model.Roles" Width="1.5" PointX="0.75" PointY="8.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="user07Model.Status" Width="1.5" PointX="3" PointY="6.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="user07Model.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="user07Model.Users" Width="1.5" PointX="3" PointY="8.5" IsExpanded="true" />
+        <AssociationConnector Association="user07Model.FK__Orders__ProductI__412EB0B6" ManuallyRouted="false" />
+        <AssociationConnector Association="user07Model.FK__Orders__StatusId__4222D4EF" ManuallyRouted="false" />
+        <AssociationConnector Association="user07Model.FK__Orders__UserId__4316F928" ManuallyRouted="false" />
+        <AssociationConnector Association="user07Model.FK__Products__Produc__440B1D61" ManuallyRouted="false" />
+        <AssociationConnector Association="user07Model.FK__Users__RoleId__44FF419A" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
